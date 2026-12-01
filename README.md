@@ -10,18 +10,37 @@ O algoritmo em Python simula um bar, onde a venda de bebidas e drinks virtuais p
 
 - Python
 - SQLite
+- Tkinter (incluído na maioria das instalações do Python)
 
 ## Funcionalidades
 
 - Menu usuário.
 - Menu gerente.
-- Atualização de produtos.
-- Compra simulada de produtos.
+- Catálogo de bebidas e drinks com preços, ingredientes e quantidade de pedidos.
+- Carrinho de pedidos simulados com cálculo do total.
+- Busca por tipo e ingrediente.
+- Cadastro de bebidas, cadastro e edição de drinks, e restauração dos dados iniciais.
+- Interface gráfica e alternativa de terminal.
 
 ## Estrutura do projeto
 
-- Em produção;
+- `main.py`: inicialização e menus da versão de terminal.
+- `interface_grafica.py`: interface gráfica Tkinter.
+- `bebidas_dao.py`: operações de cadastro, consulta e pedidos.
+- `database.py`: criação e manutenção do banco SQLite.
 
 ## Como executar
 
-- Em produção;
+Execute na pasta do projeto:
+
+```bash
+python main.py
+```
+
+A interface gráfica é aberta por padrão. Para usar o menu de terminal:
+
+```bash
+python main.py --terminal
+```
+
+No painel do gerente, a senha inicial é `111111`.

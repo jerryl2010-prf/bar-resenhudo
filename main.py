@@ -516,9 +516,19 @@ def menu_gerente():
             print("[!] Opção inválida!")
 
 
-def main():
+def main(modo="grafico"):
     inicializar_banco()
     popular_dados_iniciais()
+
+    if modo == "grafico":
+        try:
+            from interface_grafica import iniciar_interface
+
+            iniciar_interface()
+            return
+        except ImportError as erro:
+            print(f"[!] Não foi possível abrir a interface gráfica: {erro}")
+            print("    Iniciando a versão de terminal.")
 
     SENHA_GERENTE = "111111"
 
@@ -547,4 +557,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+
+    modo = "terminal" if "--terminal" in sys.argv else "grafico"
+    main(modo)
