@@ -40,8 +40,7 @@ bar-resenhudo/
 ├── models/                 # Entrada dos dados
 ├── repositories/           # Consultas SQL e gravações
 ├── services/               # Regras do aplicativo
-├── interfaces/             # Interface gráfica
-└── docs/                   # Documentação do projeto
+└── interfaces/             # Interface gráfica
 ```
 
 ## Recursos
